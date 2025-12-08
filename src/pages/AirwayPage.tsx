@@ -164,7 +164,7 @@ export function AirwayPage() {
                     </div>
                     <div className="p-2 rounded bg-orange-500/10 border-l-4 border-l-orange-500">
                       <strong>Severe Dysplasia</strong>
-                      <p className="text-sm text-muted-foreground">Atypia >2/3, not full thickness</p>
+                      <p className="text-sm text-muted-foreground">Atypia &gt;2/3, not full thickness</p>
                     </div>
                     <div className="p-2 rounded bg-red-500/10 border-l-4 border-l-red-500">
                       <strong>Carcinoma in Situ</strong>
